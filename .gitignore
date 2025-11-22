@@ -1,0 +1,37 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (optional - uncomment if you don't want to track models)
+# models/*.h5
+# models/*.pkl
+
+# Dataset files (optional - uncomment if you don't want to track dataset)
+# dataset/**/*.npy
+
+# Output files
+outputs/**/*.png
+outputs/**/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
